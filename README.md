@@ -4,8 +4,8 @@ A queue monitor for Laravel: every failed job in one place, with the reason it f
 that failed, a retry button that puts that payload back where it came from, and an alerting hook for
 the failures that keep happening.
 
-The interesting part is not the table. It is that a failure record survives the queue, so a job that
-died at 3am can be read, retried and reasoned about at 9am without opening the server.
+What makes it useful is that a failure record outlives the queue, so a job that died at 3am can be
+read, retried and reasoned about at 9am without opening the server.
 
 ![Failed jobs, with open and retried counts](docs/screenshots/01-failures.png)
 
@@ -27,9 +27,7 @@ died at 3am can be read, retried and reasoned about at 9am without opening the s
 - **A detail page worth reading.** The message, the frames that belong to your app, the full payload
   as pretty JSON, retry count, when it was last retried, and whether an alert went out.
 
-| Failure detail | 
-| --- |
-| ![Failure detail](docs/screenshots/02-failure-detail.png) |
+![A single failure: message, app frames, payload](docs/screenshots/02-failure-detail.png)
 
 ## Stack
 
